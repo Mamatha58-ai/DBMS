@@ -1,0 +1,12 @@
+entities:
+--------
+contest
+Question
+User
+
+relationships:
+-------------
+
+User Participates in contest
+Contest contains questions
+User solves/tries/attempts a question
